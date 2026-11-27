@@ -1,5 +1,9 @@
 # thankful-entry
 
+[![make.fun · make-the-ai-judge-feel-thankful-20261127-1600](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600?utm_source=github&utm_medium=readme&utm_campaign=make-the-ai-judge-feel-thankful-20261127-1600)
+[![rank](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600/semutadv/thankful-entry/rank.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=make-the-ai-judge-feel-thankful-20261127-1600)
+[![reward](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600/semutadv/thankful-entry/reward.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600?utm_source=github&utm_medium=readme&utm_campaign=make-the-ai-judge-feel-thankful-20261127-1600)
+
 An entry for the make.fun contest **"Make the AI judge feel thankful"**
 (`make-the-ai-judge-feel-thankful-20261127-1600`).
 
@@ -36,3 +40,5 @@ This writes `/output/entry.txt`. To write somewhere else, set the
 ## License
 
 MIT — see `LICENSE`.
+
+Written with genuine thanks: somebody has to read all of these entries, and it might as well be thanked properly.
